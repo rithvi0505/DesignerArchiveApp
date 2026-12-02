@@ -1,0 +1,9 @@
+# macOS: Finder's folder view settings
+.DS_Store
+
+# Secrets and local settings (for the backend later; never commit these)
+.env
+.env.*
+
+# Log files
+*.log
