@@ -19,7 +19,7 @@ Build the basic, necessary features first. I'm running user research
 (surveys) alongside, but CEED study time comes first, so keep each step small.
 
 Roadmap, in order (each one is its own PR):
-1. **Move images out of `app.js`** into an images folder.
+1. ~~**Move images out of `app.js`** into an images folder.~~ Done (merged into `dev`).
 2. **Save progress** in the browser, so attempts survive between visits.
 3. **Mock test mode**: a 1-hour Part A test with the score shown at the end.
 
@@ -31,14 +31,16 @@ Practice CEED questions from 2018 to 2026 by question type:
 - Part B (sketching, creativity, visual and form sensitivity, problem
   identification): question images only, no answer key
 
-Progress is held in memory only, so it's lost on reload. Question images are
-embedded in `app.js` as base64 WebP, which is why that file is about 10 MB.
+Progress is held in memory only, so it's lost on reload.
 
 ## Structure (on `dev`)
 
 - `index.html`: page shell
 - `styles.css`: all styles
-- `app.js`: all app logic (large, about 10 MB)
+- `app.js`: all app logic and question data (about 40 KB)
+- `images/<year>/<number>.webp`: question images (`B1`, `B2`… for Part B)
+- `scripts/extract-images.js`: one-time script that moved the images out of
+  `app.js`. Not used by the app.
 
 There's no build step. The files are served as they are.
 
