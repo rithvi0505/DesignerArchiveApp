@@ -19,9 +19,18 @@ Build the basic, necessary features first. I'm running user research
 (surveys) alongside, but CEED study time comes first, so keep each step small.
 
 Roadmap, in order (each one is its own PR):
-1. ~~**Move images out of `app.js`** into an images folder.~~ Done (merged into `dev`).
+1. ~~**Move images out of `app.js`** into an images folder.~~ Done and live (released 2026-12-04).
 2. **Save progress** in the browser, so attempts survive between visits.
 3. **Mock test mode**: a 1-hour Part A test with the score shown at the end.
+
+## Tech decisions
+
+- **Plain JavaScript until after CEED, then React.** I'm new to JavaScript,
+  so building objectives 2 and 3 in plain JS teaches the basics first.
+  Migrate to React after CEED, when the app grows.
+- Keep a list of every workaround plain JS forces on us (rebuilt HTML losing
+  focus, guards for delayed updates, etc.). These are the reasons for the
+  React migration and part of the case study.
 
 ## Current app
 
@@ -59,6 +68,10 @@ Never commit straight to `main` or `production`.
 - Don't write or change code until I say so.
 - I run git commands myself (commit, push, branch, merge). Suggest the
   commands, but don't run them.
+- This project is also how I'm learning. After each feature, I take time to
+  understand the code line by line (variables, functions, methods) before
+  moving on. Don't start the next feature until I say I'm ready, and explain
+  code step by step when I ask.
 
 ## Keeping this file current
 
